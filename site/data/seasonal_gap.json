@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "definition": "busiest minus leanest month of scheduled seats, each as a share of that year's average month; window median; change is relative, not percentage points",
+  "units": [
+    {
+      "unit": "ISLAND-WIDE",
+      "label": "Island-wide",
+      "start": 0.429734655202643,
+      "end": 0.493365860990612,
+      "change": 0.148070920084312
+    },
+    {
+      "unit": "SJU",
+      "label": "San Juan (SJU)",
+      "start": 0.427118800485015,
+      "end": 0.498497032766882,
+      "change": 0.167115641364446
+    },
+    {
+      "unit": "BQN",
+      "label": "Aguadilla (BQN)",
+      "start": 0.687506296058086,
+      "end": 0.537896088709879,
+      "change": -0.2176128541746
+    },
+    {
+      "unit": "PSE",
+      "label": "Ponce (PSE)",
+      "start": 0.56865127582017,
+      "end": 0.955018742190754,
+      "change": 0.679445352185877
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Local data and outputs are never part of this repository (download from the sources in DATA_SOURCES.md)
+# Anchored to the repository root: an unanchored data/ would also ignore site/data/ (the published data contract)
+/data/
+/outputs/
+/dist/
+/private/
+node_modules/
+test-results/
+playwright-report/
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+tests/**/last_*.csv

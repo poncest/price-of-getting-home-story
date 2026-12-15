@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "windows": {
+    "access": "2010-2012 vs 2023-2025",
+    "fares": "2010-2012 vs mid-2022 to mid-2025",
+    "fare_seasonality": "2010-2012 vs 2022-2024",
+    "fare_data_end": "2025Q2"
+  },
+  "price": {
+    "direction": "lower",
+    "units": ["ISLAND-WIDE", "SJU", "BQN", "PSE"],
+    "island_wide_support": "Limited support",
+    "airports_support": "Supported",
+    "route_mix_established": false
+  },
+  "access": {
+    "seats_change": 0.63272909479241,
+    "nonstop_origins_change": 0.605263157894737
+  },
+  "timing": {
+    "gap_start": 0.429734655202643,
+    "gap_end": 0.493365860990612,
+    "gap_change": 0.148070920084312,
+    "fare_seasonality": {
+      "ISLAND-WIDE": "more uneven",
+      "SJU": "more uneven",
+      "BQN": "more uneven",
+      "PSE": "less uneven"
+    },
+    "h3": {
+      "ISLAND-WIDE": "Supported",
+      "SJU": "Supported",
+      "BQN": "Limited support",
+      "PSE": "Limited support"
+    }
+  }
+}

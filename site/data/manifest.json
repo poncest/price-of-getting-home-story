@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "generated_by": "R/15_phase4_export_public.R",
+  "source": {
+    "inputs": [
+      "data/processed/p1_access_monthly.csv",
+      "data/processed/p1_capacity_seasonality.csv"
+    ],
+    "md5": [
+      "56df8ac461cc441ef191aa6751949fc5",
+      "405fd4ab4feedc7073c5d0e694f47a29"
+    ]
+  },
+  "stage_b_crosscheck": "passed",
+  "fare_mode": "cleared",
+  "files": [
+    {
+      "file": "summary.json",
+      "md5": "72f9c8e23e51279ff295a5b81c5c1123"
+    },
+    {
+      "file": "access_windows.json",
+      "md5": "b9d27f0efb428e0d9353a97018488dcf"
+    },
+    {
+      "file": "seasonal_gap.json",
+      "md5": "82d32bda7d1e5dd51b93dd9260d51145"
+    },
+    {
+      "file": "seasonality_cycle.json",
+      "md5": "d3ca83018e8fed7e50e22cd8a8a984dc"
+    },
+    {
+      "file": "fares_cleared.json",
+      "md5": "261392ac92eef9700cfbda5e0287af0d"
+    },
+    {
+      "file": "seats_context.json",
+      "md5": "63cb9a0c63597e5ad062db5129abcf0e"
+    },
+    {
+      "file": "outcomes.json",
+      "md5": "455f911ccba6660d476c116bc3b9159a"
+    }
+  ],
+  "fare_disclosure": {
+    "decision_id": "P5-W1-20261213",
+    "decision_record": "decisions/2026-12-13_phase5_disclosure.md",
+    "cleared_list": "contract/fares_cleared_list.json",
+    "cleared_list_md5": "927d6958829d705749edc8b3e738aa3f",
+    "generated_by": "R/17_phase5_export_cleared.R"
+  }
+}

@@ -1,0 +1,17 @@
+decision_id,candidate,unit,statistic,source,status,display,precision,conditions
+P5-W1-20261213,C1,ISLAND-WIDE,window medians and change (T1a F1),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared,values,whole dollars; change whole percent computed before rounding,Q-PERIOD;Q-MEASURE;Q-WINDOWS;Q-ROUTEMIX;Q-IW-LIMITED;Q-NOT-AFFORDABILITY
+P5-W1-20261213,C1,SJU,window medians and change (T1a F1),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared,values,whole dollars; change whole percent computed before rounding,Q-PERIOD;Q-MEASURE;Q-WINDOWS;Q-ROUTEMIX;Q-NOT-AFFORDABILITY
+P5-W1-20261213,C1,BQN,window medians and change (T1a F1),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared,values,whole dollars; change whole percent computed before rounding,Q-PERIOD;Q-MEASURE;Q-WINDOWS;Q-ROUTEMIX;Q-NOT-AFFORDABILITY;Q-SMALL
+P5-W1-20261213,C1,PSE,window medians and change (T1a F1),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared,values,whole dollars; change whole percent computed before rounding,Q-PERIOD;Q-MEASURE;Q-WINDOWS;Q-ROUTEMIX;Q-NOT-AFFORDABILITY;Q-SMALL;Q-PSE-OBSERVED
+P5-W1-20261213,C2,ISLAND-WIDE,quarterly medians 2010Q1-2025Q2,data/processed/p1_fare_cells.csv (era DB1B; computed; supported),cleared,values (only if the chart is kept),whole dollars,Q-PERIOD;Q-MEASURE;Q-PATH-UNTESTED;Q-NO-EXTREMES
+P5-W1-20261213,C3,SJU,quarterly medians,data/processed/p1_fare_cells.csv,not cleared,none,,
+P5-W1-20261213,C3,BQN,quarterly medians,data/processed/p1_fare_cells.csv,not cleared,none,,
+P5-W1-20261213,C3,PSE,quarterly medians,data/processed/p1_fare_cells.csv,not cleared,none,,
+P5-W1-20261213,C4,ISLAND-WIDE,fare seasonality MRSD start end change (T3b),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared,values,level one decimal percent; change whole percent computed before rounding (presentation condition proposed in PGH_10; owner to confirm),Q-QUARTERLY;Q-ONE-QUARTER;Q-NOT-TRAVELLER;Q-FARE-SEAS-WINDOWS
+P5-W1-20261213,C4,SJU,fare seasonality MRSD start end change (T3b),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared,values,level one decimal percent; change whole percent computed before rounding (presentation condition proposed in PGH_10; owner to confirm),Q-QUARTERLY;Q-ONE-QUARTER;Q-NOT-TRAVELLER;Q-FARE-SEAS-WINDOWS
+P5-W1-20261213,C4,BQN,fare seasonality (T3b),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared with presentation condition,direction only,,Q-SMALL;Q-NOT-TRAVELLER
+P5-W1-20261213,C4,PSE,fare seasonality (T3b),outputs/phase2/stage_b/B1/p2b_assessments.csv,cleared with presentation condition,direction only,,Q-SMALL;Q-NOT-TRAVELLER
+P5-W1-20261213,C5,ALL,fixed-basket indices,Phase 1 / Stage B,not cleared,none (qualification as text only),,Q-ROUTEMIX
+P5-W1-20261213,DB1C,ALL,any DB1C fare value (2025Q3 onward),DB1C,not cleared,none,,
+P5-W1-20261213,C6,ISLAND-WIDE,DX1 same-route counts and cohort coverage (disclosure record §5b),outputs/phase5/dx/dx1_market_cohort.csv (DX1-P: markets; markets_lower; markets_higher; markets_unchanged) and outputs/phase5/dx/dx1_coverage.csv,cleared,counts and coverage,counts whole numbers; coverage whole percent per window,Q-SUPPLEMENTARY;Q-COUNTS-ONLY
+P5-W1-20261213,C6,SJU,DX1 same-route counts and cohort coverage (disclosure record §5b),outputs/phase5/dx/dx1_market_cohort.csv (DX1-P: markets; markets_lower; markets_higher; markets_unchanged) and outputs/phase5/dx/dx1_coverage.csv,cleared,counts and coverage,counts whole numbers; coverage whole percent per window,Q-SUPPLEMENTARY;Q-COUNTS-ONLY

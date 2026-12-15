@@ -1,0 +1,378 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "generated_by": "R/20_phase5_export_outcomes.R",
+  "source": "Frozen Phase 2 outcomes (Stage B, run B1) and the Phase 2 gate RG-1 extraction; labels only",
+  "h0_statement": "Getting home has not become materially harder.",
+  "h0_note": "Assessed per dimension and unit, never overall. 'Supported' means the measured change lay within the owner-defined small band or favoured travellers; it is not a statistical equivalence claim.",
+  "outcomes": [
+    {
+      "hypothesis": "H1",
+      "dimension": "price",
+      "unit": "ISLAND-WIDE",
+      "outcome": "Not supported",
+      "rule": "steps 1-5, rule F, Q6-5"
+    },
+    {
+      "hypothesis": "H1",
+      "dimension": "price",
+      "unit": "BQN",
+      "outcome": "Not supported",
+      "rule": "steps 1-5, rule F, Q6-5"
+    },
+    {
+      "hypothesis": "H1",
+      "dimension": "price",
+      "unit": "PSE",
+      "outcome": "Not supported",
+      "rule": "steps 1-5, rule F, Q6-5"
+    },
+    {
+      "hypothesis": "H1",
+      "dimension": "price",
+      "unit": "SJU",
+      "outcome": "Not supported",
+      "rule": "steps 1-5, rule F, Q6-5"
+    },
+    {
+      "hypothesis": "H2",
+      "dimension": "access",
+      "unit": "ISLAND-WIDE",
+      "outcome": "Not supported",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H2",
+      "dimension": "access",
+      "unit": "BQN",
+      "outcome": "Not supported",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H2",
+      "dimension": "access",
+      "unit": "PSE",
+      "outcome": "Not supported",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H2",
+      "dimension": "access",
+      "unit": "SJU",
+      "outcome": "Not supported",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H3",
+      "dimension": "seasonality",
+      "unit": "ISLAND-WIDE",
+      "outcome": "Supported",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H3",
+      "dimension": "seasonality",
+      "unit": "BQN",
+      "outcome": "Limited support",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H3",
+      "dimension": "seasonality",
+      "unit": "PSE",
+      "outcome": "Limited support",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H3",
+      "dimension": "seasonality",
+      "unit": "SJU",
+      "outcome": "Supported",
+      "rule": "rule C"
+    },
+    {
+      "hypothesis": "H4",
+      "dimension": "price",
+      "unit": "airports vs island-wide",
+      "outcome": "Not supported",
+      "rule": "rule H4, Q6-5 (cut-off sensitive: FALSE)"
+    },
+    {
+      "hypothesis": "H4",
+      "dimension": "access",
+      "unit": "airports vs island-wide",
+      "outcome": "Not supported",
+      "rule": "rule H4 (rule C per unit)"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "price",
+      "unit": "ISLAND-WIDE",
+      "outcome": "Limited support",
+      "rule": "rule H0, Q6-5"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "access",
+      "unit": "ISLAND-WIDE",
+      "outcome": "Supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "seasonality",
+      "unit": "ISLAND-WIDE",
+      "outcome": "Not supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "price",
+      "unit": "BQN",
+      "outcome": "Supported",
+      "rule": "rule H0, Q6-5"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "access",
+      "unit": "BQN",
+      "outcome": "Supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "seasonality",
+      "unit": "BQN",
+      "outcome": "Not supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "price",
+      "unit": "PSE",
+      "outcome": "Supported",
+      "rule": "rule H0, Q6-5"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "access",
+      "unit": "PSE",
+      "outcome": "Supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "seasonality",
+      "unit": "PSE",
+      "outcome": "Not supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "price",
+      "unit": "SJU",
+      "outcome": "Supported",
+      "rule": "rule H0, Q6-5"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "access",
+      "unit": "SJU",
+      "outcome": "Supported",
+      "rule": "rule H0, co-primaries"
+    },
+    {
+      "hypothesis": "H0",
+      "dimension": "seasonality",
+      "unit": "SJU",
+      "outcome": "Not supported",
+      "rule": "rule H0, co-primaries"
+    }
+  ],
+  "h0_cutoff_sensitivity": [
+    {
+      "dimension": "price",
+      "unit": "ISLAND-WIDE",
+      "final_outcome": "Limited support",
+      "cutoff_sensitive": true,
+      "sets_total": 9,
+      "sets_matching_final": 8,
+      "sets": [
+        {
+          "cutoffs": "primary",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w1=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=20",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w2=0.33",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w2=0.67",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w3=5",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w3=20",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w4=0.33",
+          "provisional_outcome": "Limited support"
+        },
+        {
+          "cutoffs": "w4=0.67",
+          "provisional_outcome": "Limited support"
+        }
+      ]
+    },
+    {
+      "dimension": "price",
+      "unit": "SJU",
+      "final_outcome": "Supported",
+      "cutoff_sensitive": false,
+      "sets_total": 9,
+      "sets_matching_final": 9,
+      "sets": [
+        {
+          "cutoffs": "primary",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=20",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w2=0.33",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w2=0.67",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w3=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w3=20",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w4=0.33",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w4=0.67",
+          "provisional_outcome": "Supported"
+        }
+      ]
+    },
+    {
+      "dimension": "price",
+      "unit": "BQN",
+      "final_outcome": "Supported",
+      "cutoff_sensitive": false,
+      "sets_total": 9,
+      "sets_matching_final": 9,
+      "sets": [
+        {
+          "cutoffs": "primary",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=20",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w2=0.33",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w2=0.67",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w3=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w3=20",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w4=0.33",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w4=0.67",
+          "provisional_outcome": "Supported"
+        }
+      ]
+    },
+    {
+      "dimension": "price",
+      "unit": "PSE",
+      "final_outcome": "Supported",
+      "cutoff_sensitive": false,
+      "sets_total": 9,
+      "sets_matching_final": 9,
+      "sets": [
+        {
+          "cutoffs": "primary",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w1=20",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w2=0.33",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w2=0.67",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w3=5",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w3=20",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w4=0.33",
+          "provisional_outcome": "Supported"
+        },
+        {
+          "cutoffs": "w4=0.67",
+          "provisional_outcome": "Supported"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "generated_by": "R/19_phase5_export_context.R",
+  "source": "BTS T-100 Domestic Segment, scheduled passenger service; values passed through from the closed DX extension (decisions/2026-12-13_phase5_dx_results.md)",
+  "supplementary": "Supplementary check, specified after the preregistered tests in a frozen addendum; it changes no preregistered outcome.",
+  "benchmark": {
+    "windows": {
+      "start": "2010-2012",
+      "end": "2023-2025"
+    },
+    "statistic": "median of the window: annual scheduled seats; seasonal amplitude = busiest minus leanest month as a share of the average month",
+    "units": [
+      {
+        "scope": "pr_in",
+        "label": "Puerto Rico (from the US mainland)",
+        "seats_start": 4294827,
+        "seats_end": 7012289,
+        "seats_change": 0.63272909479241,
+        "amp_start": 0.429734655202643,
+        "amp_end": 0.493365860990612,
+        "amp_change": 0.148070920084312
+      },
+      {
+        "scope": "national",
+        "label": "US domestic (50 states and DC)",
+        "seats_start": 813222098,
+        "seats_end": 1036902453,
+        "seats_change": 0.275054447671932,
+        "amp_start": 0.205089314750707,
+        "amp_end": 0.191088804194829,
+        "amp_change": -0.0682654314433505
+      }
+    ]
+  },
+  "months": {
+    "unit": "ISLAND-WIDE",
+    "windows": {
+      "start": "2010-2012",
+      "end": "2023-2025"
+    },
+    "groups": "lean and peak = the three months with the lowest and highest 2010-12 share of the year",
+    "lean_median_change": 0.571084481810103,
+    "peak_median_change": 0.591598153701508,
+    "every_month_gained": true,
+    "months": [
+      {
+        "month": 1,
+        "seats_start": 357343,
+        "seats_end": 608071,
+        "seats_change": 0.701645198031023,
+        "group": "other"
+      },
+      {
+        "month": 2,
+        "seats_start": 327961,
+        "seats_end": 531949,
+        "seats_change": 0.621988590106751,
+        "group": "other"
+      },
+      {
+        "month": 3,
+        "seats_start": 387153,
+        "seats_end": 616192,
+        "seats_change": 0.591598153701508,
+        "group": "peak"
+      },
+      {
+        "month": 4,
+        "seats_start": 369389,
+        "seats_end": 586490,
+        "seats_change": 0.587730008202735,
+        "group": "other"
+      },
+      {
+        "month": 5,
+        "seats_start": 365217,
+        "seats_end": 613965,
+        "seats_change": 0.681096444031904,
+        "group": "other"
+      },
+      {
+        "month": 6,
+        "seats_start": 392961,
+        "seats_end": 627368,
+        "seats_change": 0.596514666849891,
+        "group": "peak"
+      },
+      {
+        "month": 7,
+        "seats_start": 425917,
+        "seats_end": 666566,
+        "seats_change": 0.565013840724836,
+        "group": "peak"
+      },
+      {
+        "month": 8,
+        "seats_start": 379980,
+        "seats_end": 588604,
+        "seats_change": 0.549039423127533,
+        "group": "other"
+      },
+      {
+        "month": 9,
+        "seats_start": 272114,
+        "seats_end": 411905,
+        "seats_change": 0.5137221899645,
+        "group": "lean"
+      },
+      {
+        "month": 10,
+        "seats_start": 283564,
+        "seats_end": 445503,
+        "seats_change": 0.571084481810103,
+        "group": "lean"
+      },
+      {
+        "month": 11,
+        "seats_start": 307428,
+        "seats_end": 537344,
+        "seats_change": 0.747869419831635,
+        "group": "lean"
+      },
+      {
+        "month": 12,
+        "seats_start": 374552,
+        "seats_end": 667123,
+        "seats_change": 0.781122514363827,
+        "group": "other"
+      }
+    ]
+  },
+  "airport_months_fewer_seats": {
+    "SJU": [],
+    "BQN": [],
+    "PSE": [9, 10]
+  }
+}

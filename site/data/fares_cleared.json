@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "fare_mode": "cleared",
+  "decision_id": "P5-W1-20261213",
+  "generated_by": "R/17_phase5_export_cleared.R",
+  "measure": "Median fare paid on mainland-Puerto Rico tickets in the DB1B 10% survey sample, inflation-adjusted to 2024 dollars; taxes included, bag and seat fees excluded.",
+  "rounding": "C1 and C2 whole dollars; C4 levels one decimal percent; every change is computed from unrounded frozen values, then rounded to a whole percent; C6 coverage whole percent.",
+  "qualifications": {
+    "Q-PERIOD": "Fare data end in 2025Q2 (mid-2025); nothing here describes fares after that.",
+    "Q-MEASURE": "Median fare paid on mainland-Puerto Rico tickets in the DB1B 10% survey sample, inflation-adjusted to 2024 dollars; taxes included, bag and seat fees excluded.",
+    "Q-WINDOWS": "A comparison of two windows: 2010-12 and mid-2022 to mid-2025.",
+    "Q-ROUTEMIX": "The data do not establish how much of the fall reflects a change in which markets travellers flew.",
+    "Q-IW-LIMITED": "Island-wide, support for the broader price conclusion is limited: it holds under some ways of screening the survey data but not others.",
+    "Q-NOT-AFFORDABILITY": "Not a measure of affordability: there are no income data.",
+    "Q-SMALL": "Smaller airport: fewer observations.",
+    "Q-PSE-OBSERVED": "Ponce: observed median only.",
+    "Q-PATH-UNTESTED": "Only the two windows were compared; the quarterly path between them was not tested.",
+    "Q-NO-EXTREMES": "No highest, lowest or average quarterly fare is reported.",
+    "Q-QUARTERLY": "Quarterly resolution: the typical distance of a quarter's median fare from its annual level.",
+    "Q-ONE-QUARTER": "The measure barely registers a change confined to one quarter.",
+    "Q-NOT-TRAVELLER": "Measured variation across the year, not the difficulty any individual traveller faced.",
+    "Q-FARE-SEAS-WINDOWS": "Fare seasonality windows: 2010-12 and 2022-24.",
+    "Q-SUPPLEMENTARY": "Supplementary check, specified after the preregistered tests in a frozen addendum; it changes no preregistered outcome.",
+    "Q-COUNTS-ONLY": "Counts of routes and passenger coverage only; no route is named and no route-level or passenger-weighted fare change is shown."
+  },
+  "values": {
+    "c1": {
+      "windows": {
+        "start": "2010Q1-2012Q4",
+        "end": "2022Q3-2025Q2"
+      },
+      "units": [
+        {
+          "unit": "ISLAND-WIDE",
+          "label": "Island-wide",
+          "start_usd": 249,
+          "end_usd": 186,
+          "change_pct": -25
+        },
+        {
+          "unit": "SJU",
+          "label": "San Juan (SJU)",
+          "start_usd": 253,
+          "end_usd": 189,
+          "change_pct": -25
+        },
+        {
+          "unit": "BQN",
+          "label": "Aguadilla (BQN)",
+          "start_usd": 222,
+          "end_usd": 156,
+          "change_pct": -29
+        },
+        {
+          "unit": "PSE",
+          "label": "Ponce (PSE)",
+          "start_usd": 216,
+          "end_usd": 148,
+          "change_pct": -31
+        }
+      ]
+    },
+    "c2": {
+      "unit": "ISLAND-WIDE",
+      "data_end": "2025Q2",
+      "quarters": [
+        {
+          "period_q": "2010Q1",
+          "usd": 238
+        },
+        {
+          "period_q": "2010Q2",
+          "usd": 236
+        },
+        {
+          "period_q": "2010Q3",
+          "usd": 244
+        },
+        {
+          "period_q": "2010Q4",
+          "usd": 269
+        },
+        {
+          "period_q": "2011Q1",
+          "usd": 286
+        },
+        {
+          "period_q": "2011Q2",
+          "usd": 278
+        },
+        {
+          "period_q": "2011Q3",
+          "usd": 253
+        },
+        {
+          "period_q": "2011Q4",
+          "usd": 261
+        },
+        {
+          "period_q": "2012Q1",
+          "usd": 274
+        },
+        {
+          "period_q": "2012Q2",
+          "usd": 240
+        },
+        {
+          "period_q": "2012Q3",
+          "usd": 233
+        },
+        {
+          "period_q": "2012Q4",
+          "usd": 242
+        },
+        {
+          "period_q": "2013Q1",
+          "usd": 258
+        },
+        {
+          "period_q": "2013Q2",
+          "usd": 245
+        },
+        {
+          "period_q": "2013Q3",
+          "usd": 259
+        },
+        {
+          "period_q": "2013Q4",
+          "usd": 269
+        },
+        {
+          "period_q": "2014Q1",
+          "usd": 264
+        },
+        {
+          "period_q": "2014Q2",
+          "usd": 253
+        },
+        {
+          "period_q": "2014Q3",
+          "usd": 249
+        },
+        {
+          "period_q": "2014Q4",
+          "usd": 267
+        },
+        {
+          "period_q": "2015Q1",
+          "usd": 288
+        },
+        {
+          "period_q": "2015Q2",
+          "usd": 282
+        },
+        {
+          "period_q": "2015Q3",
+          "usd": 276
+        },
+        {
+          "period_q": "2015Q4",
+          "usd": 268
+        },
+        {
+          "period_q": "2016Q1",
+          "usd": 262
+        },
+        {
+          "period_q": "2016Q2",
+          "usd": 236
+        },
+        {
+          "period_q": "2016Q3",
+          "usd": 243
+        },
+        {
+          "period_q": "2016Q4",
+          "usd": 245
+        },
+        {
+          "period_q": "2017Q1",
+          "usd": 240
+        },
+        {
+          "period_q": "2017Q2",
+          "usd": 256
+        },
+        {
+          "period_q": "2017Q3",
+          "usd": 258
+        },
+        {
+          "period_q": "2017Q4",
+          "usd": 233
+        },
+        {
+          "period_q": "2018Q1",
+          "usd": 218
+        },
+        {
+          "period_q": "2018Q2",
+          "usd": 207
+        },
+        {
+          "period_q": "2018Q3",
+          "usd": 221
+        },
+        {
+          "period_q": "2018Q4",
+          "usd": 253
+        },
+        {
+          "period_q": "2019Q1",
+          "usd": 226
+        },
+        {
+          "period_q": "2019Q2",
+          "usd": 240
+        },
+        {
+          "period_q": "2019Q3",
+          "usd": 233
+        },
+        {
+          "period_q": "2019Q4",
+          "usd": 226
+        },
+        {
+          "period_q": "2020Q1",
+          "usd": 183
+        },
+        {
+          "period_q": "2020Q2",
+          "usd": 182
+        },
+        {
+          "period_q": "2020Q3",
+          "usd": 109
+        },
+        {
+          "period_q": "2020Q4",
+          "usd": 111
+        },
+        {
+          "period_q": "2021Q1",
+          "usd": 118
+        },
+        {
+          "period_q": "2021Q2",
+          "usd": 178
+        },
+        {
+          "period_q": "2021Q3",
+          "usd": 194
+        },
+        {
+          "period_q": "2021Q4",
+          "usd": 194
+        },
+        {
+          "period_q": "2022Q1",
+          "usd": 185
+        },
+        {
+          "period_q": "2022Q2",
+          "usd": 225
+        },
+        {
+          "period_q": "2022Q3",
+          "usd": 219
+        },
+        {
+          "period_q": "2022Q4",
+          "usd": 194
+        },
+        {
+          "period_q": "2023Q1",
+          "usd": 193
+        },
+        {
+          "period_q": "2023Q2",
+          "usd": 200
+        },
+        {
+          "period_q": "2023Q3",
+          "usd": 172
+        },
+        {
+          "period_q": "2023Q4",
+          "usd": 186
+        },
+        {
+          "period_q": "2024Q1",
+          "usd": 187
+        },
+        {
+          "period_q": "2024Q2",
+          "usd": 173
+        },
+        {
+          "period_q": "2024Q3",
+          "usd": 168
+        },
+        {
+          "period_q": "2024Q4",
+          "usd": 185
+        },
+        {
+          "period_q": "2025Q1",
+          "usd": 174
+        },
+        {
+          "period_q": "2025Q2",
+          "usd": 178
+        }
+      ]
+    },
+    "c4": {
+      "windows": {
+        "start": "2010-2012",
+        "end": "2022-2024"
+      },
+      "units": [
+        {
+          "unit": "ISLAND-WIDE",
+          "label": "Island-wide",
+          "direction": "more uneven",
+          "start_pct": 3.7,
+          "end_pct": 4.8,
+          "change_pct": 28
+        },
+        {
+          "unit": "SJU",
+          "label": "San Juan (SJU)",
+          "direction": "more uneven",
+          "start_pct": 3.9,
+          "end_pct": 5.2,
+          "change_pct": 31
+        },
+        {
+          "unit": "BQN",
+          "label": "Aguadilla (BQN)",
+          "direction": "more uneven"
+        },
+        {
+          "unit": "PSE",
+          "label": "Ponce (PSE)",
+          "direction": "less uneven"
+        }
+      ]
+    },
+    "c6": {
+      "windows": {
+        "start": "2010Q1-2012Q4",
+        "end": "2022Q3-2025Q2"
+      },
+      "check": "DX1 same-route reconciliation (supplementary)",
+      "units": [
+        {
+          "unit": "ISLAND-WIDE",
+          "label": "Island-wide",
+          "eligible_routes": 59,
+          "routes_lower": 58,
+          "routes_higher": 1,
+          "routes_unchanged": 0,
+          "coverage_start_pct": 94,
+          "coverage_end_pct": 93
+        },
+        {
+          "unit": "SJU",
+          "label": "San Juan (SJU)",
+          "eligible_routes": 53,
+          "routes_lower": 52,
+          "routes_higher": 1,
+          "routes_unchanged": 0,
+          "coverage_start_pct": 94,
+          "coverage_end_pct": 94
+        }
+      ]
+    }
+  }
+}

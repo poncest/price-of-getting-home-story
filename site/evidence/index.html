@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence and methods · The Price of Getting Home</title>
+<meta name="description" content="Sources, definitions, preregistration, every formal outcome, supplementary checks, sensitivity, the full quarterly fare record, reproducibility, disclosures and how to cite.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Evidence and methods · The Price of Getting Home">
+<meta property="og:description" content="Sources, definitions, preregistration, every formal outcome, supplementary checks, sensitivity, the full quarterly fare record, reproducibility, disclosures and how to cite.">
+<meta property="og:url" content="https://price-of-getting-home.netlify.app/evidence/">
+<meta property="og:image" content="https://price-of-getting-home.netlify.app/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Typical fare paid, after inflation, 2010–12 and mid-2022 to mid-2025: lower island-wide and at San Juan, Aguadilla and Ponce.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../vendor/d3.v7.9.2.min.js" defer></script>
+<script type="module" src="../js/evidence.js"></script>
+</head>
+<body class="evidence-page">
+<a class="skip-link" href="#content">Skip to the contents</a>
+
+<header class="masthead ev-masthead">
+  <div class="col">
+    <p class="back"><a href="../">← Back to the story</a></p>
+    <p class="kicker">The Price of Getting Home</p>
+    <h1>Evidence and methods</h1>
+    <p class="dek ev-dek">How the findings were produced, how they can be checked, and where they stop.</p>
+    <p class="byline byline-cite">Steven Ponce · <a href="https://orcid.org/0000-0003-4457-1633">ORCID 0000-0003-4457-1633</a> · <a href="#cite">How to cite</a></p>
+    <p class="byline">Published <span class="pubdate">15 December 2026</span></p>
+  </div>
+</header>
+
+<main id="content">
+  <p id="load-error" class="col note" hidden></p>
+  <nav class="col ev-toc" aria-labelledby="toc-h">
+    <h2 id="toc-h" class="ev-toc-h">Contents</h2>
+    <ol>
+      <li><a href="#data">Data and definitions</a></li>
+      <li><a href="#preregistration">Preregistration</a></li>
+      <li><a href="#outcomes">Formal outcomes</a></li>
+      <li><a href="#supplementary">Supplementary checks</a></li>
+      <li><a href="#robustness">Robustness and sensitivity</a></li>
+      <li><a href="#quarterly">Full quarterly record</a></li>
+      <li><a href="#reproducibility">Reproducibility</a></li>
+      <li><a href="#disclosures">Disclosures</a></li>
+      <li><a href="#cite">How to cite</a></li>
+    </ol>
+  </nav>
+
+  <section class="col ev" id="data" aria-labelledby="data-h">
+    <h2 id="data-h"><span class="ev-n">1</span>Data and definitions</h2>
+    <dl class="ev-dl">
+      <dt>Fares</dt><dd>US DOT Airline Origin and Destination Survey (DB1B), a 10% sample of tickets, 2010 Q1 to 2025 Q2. The measure is the passenger-weighted median fare paid on mainland-to-Puerto Rico tickets, inflation-adjusted to 2024 dollars; taxes included, optional bag and seat fees excluded; quarterly. Fares under 25 US dollars (nominal) are excluded. From July 2025 the survey changed (DB1C); those fares are not compared with earlier ones and are not reported.</dd>
+      <dt>Scheduled seats and service</dt><dd>BTS T-100 Domestic Segment, scheduled passenger service (class F), monthly, 2010–2025: scheduled seats, departures performed, and the number of mainland airports with nonstop service. Airports are found from the data, not listed in advance: San Juan (SJU), Aguadilla (BQN) and Ponce (PSE). Island-wide combines the three.</dd>
+      <dt>Inflation</dt><dd>BLS Consumer Price Index for All Urban Consumers (CPI-U, all items, US city average), to 2024 dollars.</dd>
+      <dt>Seasonal measures</dt><dd>Seats: the gap between the busiest and leanest months, each as a share of that year’s average month. Fares: the typical distance of a quarter’s median fare from its annual level (median relative seasonal deviation), which barely registers a change confined to one quarter.</dd>
+      <dt>Data vintage</dt><dd>Fixed release boundaries: fares to 2025 Q2; seats to 2025 (the 2026 months released by the retrieval date are outside every comparison). Files retrieved 10–11 December 2026 and registered with checksums before analysis. Not updated after publication.</dd>
+    </dl>
+  </section>
+
+  <section class="col ev" id="preregistration" aria-labelledby="prereg-h">
+    <h2 id="prereg-h"><span class="ev-n">2</span>Preregistration</h2>
+    <p>The four questions (H1–H4), the overall question (H0), the measures, the comparison windows and the outcome rules were written down and frozen on 12 December 2026, before any comparison between the two periods was computed.</p>
+    <ul>
+      <li><strong>Windows.</strong> Fares: 2010 Q1–2012 Q4 against 2022 Q3–2025 Q2 (the last twelve quarters of the survey). Seats: 2010–2012 against 2023–2025. Each value is the median of its window. 2020–21 is in neither window.</li>
+      <li><strong>Size bands, owner-defined.</strong> Fares and capacity: under 5% small, 5% to under 10% moderate, 10% or more large. Seasonal measures: under 10%, 10% to under 20%, and 20% or more.</li>
+      <li><strong>Outcomes.</strong> Each question gets one of four descriptive labels (supported, limited support, not supported, insufficient evidence) by fixed rules. They are not tests of statistical significance or equivalence.</li>
+      <li><strong>Not fully data-blind.</strong> The preregistration says so itself: an earlier data-quality review had reported some extremes of the fixed-route diagnostics before certain cut-offs were set. No comparison between the two periods had been computed. The story states the same position.</li>
+    </ul>
+  </section>
+
+  <section class="col-wide ev" id="outcomes" aria-labelledby="outcomes-h">
+    <div class="ev-narrow">
+      <h2 id="outcomes-h"><span class="ev-n">3</span>Formal outcomes</h2>
+      <p>Every preregistered outcome, by unit. H1–H4 ask whether getting home deteriorated in a particular way; H0 states that it <em>has not</em> become materially harder, assessed separately for price, access and timing and never as one score.</p>
+    </div>
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="outcomes-cap" id="outcomes-table"></div>
+    <p class="note ev-narrow" id="h0-note"></p>
+  </section>
+
+  <section class="col ev" id="supplementary" aria-labelledby="supp-h">
+    <h2 id="supp-h"><span class="ev-n">4</span>Supplementary checks</h2>
+    <p>After an outside review asked whether the findings rested on route mix, industry-wide growth or a temporary calendar shift, three checks were specified in a separate plan, frozen on 13 December 2026, and run once. They can qualify how a result is described; they change no preregistered outcome.</p>
+    <h3>Same routes in both periods</h3>
+    <p>Each route flown in both fare windows is compared with itself. Only counts and coverage are published: no route is named and no route-level or passenger-weighted change is shown.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Same-route comparison" id="c6-table"></div>
+    <h3>US domestic benchmark</h3>
+    <p>The same measures for flights within the 50 states and DC, with Puerto Rico and the territories excluded.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="US domestic benchmark" id="bench-table"></div>
+    <h3>Month by month, and persistence</h3>
+    <p>Every month gained scheduled seats island-wide, and the typical fare was lower in every season, island-wide and at San Juan. The widening of the seat calendar rests mainly on 2024–25: in 2022 and 2023 the gap was at or below its early-2010s level. Fares were more uneven between seasons in each of 2022–24; the size of that increase is uncertain.</p>
+  </section>
+
+  <section class="col ev" id="robustness" aria-labelledby="rob-h">
+    <h2 id="rob-h"><span class="ev-n">5</span>Robustness and sensitivity</h2>
+    <p>The fixed-route part of the price rules depends on cut-offs for which route comparisons are usable. The overall price outcome (H0, price) was recomputed under nine preregistered cut-off sets.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Cut-off sensitivity of the H0 price outcome" id="sens-table"></div>
+    <p class="note" id="sens-note"></p>
+  </section>
+
+  <section class="col-wide ev" id="quarterly" aria-labelledby="p1b-title">
+    <figure class="chart chart-secondary" aria-labelledby="p1b-title">
+      <h2 class="chart-title" id="p1b-title"><span class="ev-n">6</span>Full quarterly record: both compared windows sit outside the 2020–21 dip</h2>
+      <p class="chart-sub">Island-wide typical fare paid each quarter, 2024 dollars, 2010 to <span class="nowrap">mid-2025</span>. Shaded: the two windows the test compared.</p>
+      <div class="chart-body" id="p1b"></div>
+      <figcaption>Only the two windows were compared; the quarterly path between them was not tested. No highest, lowest or average quarter is reported. Nothing here describes fares after <span class="nowrap">mid-2025</span>.</figcaption>
+      <details class="data" id="p1b-data"></details>
+    </figure>
+  </section>
+
+  <section class="col ev" id="reproducibility" aria-labelledby="repro-h">
+    <h2 id="repro-h"><span class="ev-n">7</span>Reproducibility</h2>
+    <ul>
+      <li>Every number on these pages is computed in R and exported to a small set of data files; the page code only formats and places them.</li>
+      <li>Each export is checked by a separate re-derivation written independently, and the shareable build is checked against an explicit list of files and values that may be published. Anything else stops the build.</li>
+      <li>The analysis was frozen in stages, each closed by a recorded review: data validation, the analytical datasets, and the preregistered assessments.</li>
+      <li>Code, data contract and tests: <a href="https://github.com/poncest/price-of-getting-home-story">github.com/poncest/price-of-getting-home-story</a>.</li>
+    </ul>
+  </section>
+
+  <section class="col ev" id="disclosures" aria-labelledby="disc-h">
+    <h2 id="disc-h"><span class="ev-n">8</span>Disclosures</h2>
+    <ul>
+      <li>Independent personal research using public government data. Not affiliated with, sponsored by or endorsed by any employer or other organisation.</li>
+      <li>Developed on personal time, using personal equipment and accounts, as a noncommercial project for education and professional development.</li>
+      <li>Data: public US government statistics (BTS, US DOT; BLS). Results for individual airlines are not reported.</li>
+      <li>Fare statistics are published only at the level cleared in a documented disclosure review; finer detail stays private.</li>
+    </ul>
+  </section>
+
+  <section class="col ev" id="cite" aria-labelledby="cite-h">
+    <h2 id="cite-h"><span class="ev-n">9</span>How to cite</h2>
+    <p class="cite-text">Ponce, S. (2026). <em>The Price of Getting Home: Flights between the US mainland and Puerto Rico, 2010–2025</em> [Data story]. Version 1.0.0. https://price-of-getting-home.netlify.app/. ORCID 0000-0003-4457-1633.</p>
+    <div class="bibtex-wrap">
+      <pre class="bibtex" id="bibtex" tabindex="0" role="region" aria-label="BibTeX citation">@misc{ponce2026pgh,
+  author       = {Ponce, Steven},
+  title        = {The Price of Getting Home: Flights between the {US} mainland and {Puerto Rico}, 2010--2025},
+  year         = {2026},
+  howpublished = {Data story},
+  url          = {https://price-of-getting-home.netlify.app/},
+  note         = {Version 1.0.0. Published 15 December 2026. ORCID 0000-0003-4457-1633}
+}</pre>
+      <button type="button" class="copy-btn" data-copy="bibtex">Copy BibTeX</button>
+      <p class="copy-status note" id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <p class="col back back-bottom"><a href="../">← Back to the story</a></p>
+</main>
+
+<footer class="pubfoot">
+  <div class="pf-inner">
+    <p class="pf-title">The Price of Getting Home</p>
+    <p><strong>Fixed analytical record.</strong> Fares: US DOT Origin and Destination Survey (DB1B), 2010 Q1 to 2025 Q2. Scheduled seats: BTS T-100 Domestic Segment, 2010–2025. Inflation: BLS CPI-U. Data retrieved 10–11 December 2026. Not updated after publication.</p>
+    <p>Independent personal research using public government data, developed on personal time as a noncommercial project. Not affiliated with, sponsored by or endorsed by any employer or other organisation. <a href="#disclosures">Disclosures</a></p>
+    <p class="pf-links">Steven Ponce · <a href="https://orcid.org/0000-0003-4457-1633">ORCID</a> · <a href="https://www.linkedin.com/in/stevenponce/">LinkedIn</a> · <a href="https://github.com/poncest">GitHub</a> · <a href="#cite">How to cite</a></p>
+    <p class="pf-credits">Built with R and D3; typefaces Lora and Inter (SIL Open Font License); D3 by Mike Bostock (ISC License).</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "tier": "public",
+  "source": "BTS T-100 Domestic Segment, mainland US to Puerto Rico, scheduled passenger service",
+  "windows": {
+    "start": "2010-2012",
+    "end": "2023-2025",
+    "statistic": "median of the window (annual totals for seats and departures; monthly counts for nonstop origins)"
+  },
+  "units": [
+    {
+      "unit": "ISLAND-WIDE",
+      "label": "Island-wide",
+      "seats": {
+        "start": 4294827,
+        "end": 7012289,
+        "change": 0.63272909479241
+      },
+      "departures": {
+        "start": 26218,
+        "end": 37998,
+        "change": 0.449309634602182
+      },
+      "nonstop_origins": {
+        "start": 19,
+        "end": 30.5,
+        "change": 0.605263157894737
+      }
+    },
+    {
+      "unit": "SJU",
+      "label": "San Juan (SJU)",
+      "seats": {
+        "start": 3900910,
+        "end": 6420965,
+        "change": 0.646017211368629
+      },
+      "departures": {
+        "start": 23654,
+        "end": 34652,
+        "change": 0.464953073475945
+      },
+      "nonstop_origins": {
+        "start": 19,
+        "end": 30.5,
+        "change": 0.605263157894737
+      }
+    },
+    {
+      "unit": "BQN",
+      "label": "Aguadilla (BQN)",
+      "seats": {
+        "start": 274188,
+        "end": 428654,
+        "change": 0.563357987949874
+      },
+      "departures": {
+        "start": 1748,
+        "end": 2418,
+        "change": 0.383295194508009
+      },
+      "nonstop_origins": {
+        "start": 4,
+        "end": 5,
+        "change": 0.25
+      }
+    },
+    {
+      "unit": "PSE",
+      "label": "Ponce (PSE)",
+      "seats": {
+        "start": 119500,
+        "end": 162670,
+        "change": 0.361255230125523
+      },
+      "departures": {
+        "start": 802,
+        "end": 928,
+        "change": 0.1571072319202
+      },
+      "nonstop_origins": {
+        "start": 2,
+        "end": 2,
+        "change": 0
+      }
+    }
+  ]
+}

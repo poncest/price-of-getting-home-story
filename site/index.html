@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Price of Getting Home · Flights between the US mainland and Puerto Rico, 2010–2025</title>
+<meta name="description" content="Is it harder to fly home to Puerto Rico than it was in the early 2010s? Four questions, tested with federal flight records.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Price of Getting Home">
+<meta property="og:description" content="Is it harder to fly home to Puerto Rico than it was in the early 2010s? Four questions, tested with federal flight records.">
+<meta property="og:url" content="https://price-of-getting-home.netlify.app/">
+<meta property="og:image" content="https://price-of-getting-home.netlify.app/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Typical fare paid, after inflation, 2010–12 and mid-2022 to mid-2025: lower island-wide and at San Juan, Aguadilla and Ponce.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/site.css">
+<script src="vendor/d3.v7.9.2.min.js" defer></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#story">Skip to the story</a>
+
+<!-- JO · the opening: the question, one line for skimmers, the agenda -->
+<header class="masthead">
+  <div class="col">
+    <p class="kicker">Puerto Rico · Air travel · 2010–2025</p>
+    <h1>The Price of Getting Home</h1>
+    <p class="dek">Is it harder to fly home to Puerto Rico than it was in the early 2010s?</p>
+    <p class="lede">It is a common premise that it is. Federal flight records from 2010 to 2025 make the premise testable: what travellers paid, how many seats airlines scheduled, and how those seats were spread across the year.</p>
+    <p class="byline byline-cite">Steven Ponce · <a href="https://orcid.org/0000-0003-4457-1633">ORCID 0000-0003-4457-1633</a> · <a href="evidence/#cite">How to cite</a> · <a href="evidence/">Evidence and methods</a></p>
+    <p class="byline">Published <span class="pubdate">15 December 2026</span> · Data: US Bureau of Transportation Statistics</p>
+  </div>
+  <section class="col-wide findings" aria-labelledby="findings-h">
+    <h2 id="findings-h" class="findings-h">The story in four findings</h2>
+    <ol class="findings-list">
+      <li><span class="fnum" aria-hidden="true">01</span><span class="fkey">Price</span><strong class="ftitle">The typical fare fell</strong><span class="ftext">After inflation, the typical fare paid fell <span data-fact="f_fare_pct">…</span> island-wide, and it was lower at each of the three airports, through <span class="nowrap">mid-2025</span>.</span></li>
+      <li><span class="fnum" aria-hidden="true">02</span><span class="fkey">Access</span><strong class="ftitle">Airlines scheduled far more seats</strong><span class="ftext">Scheduled seats a year rose <span data-fact="seats_iw_pct">…</span>, more than twice the growth rate of US domestic scheduled seats. Every airport gained seats.</span></li>
+      <li><span class="fnum" aria-hidden="true">03</span><span class="fkey">Timing</span><strong class="ftitle">The year grew somewhat more uneven</strong><span class="ftext">The gap between busy and lean months widened, mainly in <span class="nowrap">2024–25</span>. Every month still gained seats island-wide, and the typical fare was lower in every season.</span></li>
+      <li><span class="fnum" aria-hidden="true">04</span><span class="fkey">Airports</span><strong class="ftitle">All three airports shared in the gains on price and seats</strong><span class="ftext">No airport saw its typical fare rise or its yearly scheduled seats fall. Ponce had fewer seats in <span data-fact="pse_months_fewer">…</span> than in the early 2010s.</span></li>
+    </ol>
+    <p class="findings-scope">These findings describe the typical fare paid on mainland–Puerto Rico tickets in a 10% federal survey sample and the seats airlines scheduled, comparing the early 2010s with recent years. They do not describe what any one traveller paid or experienced.</p>
+  </section>
+</header>
+
+<main id="story">
+  <p id="load-error" class="col note" hidden></p>
+
+  <section class="col agenda" aria-labelledby="agenda-h">
+    <p class="section-key">The investigation</p>
+    <h2 id="agenda-h">Four questions, written down before the two periods were compared</h2>
+    <ol class="agenda-list">
+      <li><a href="#h1"><span class="hkey">H1</span><span class="hdim">Price</span><span class="hq">Has flying home become more expensive?</span></a></li>
+      <li><a href="#h2"><span class="hkey">H2</span><span class="hdim">Access</span><span class="hq">Has it become less accessible?</span></a></li>
+      <li><a href="#h3"><span class="hkey">H3</span><span class="hdim">Timing</span><span class="hq">Does getting home increasingly depend on when you travel?</span></a></li>
+      <li><a href="#h4"><span class="hkey">H4</span><span class="hdim">Airports</span><span class="hq">Do island-wide gains hide losses at individual airports?</span></a></li>
+    </ol>
+    <p class="agenda-then">Together they answer the overall question, <a href="#verdict">H0</a>: has getting home become materially harder?</p>
+    <p class="note">Each answer compares the early 2010s with recent years, using three-year windows. Fare data end in <span class="nowrap">mid-2025</span>. Outcomes are descriptive classifications fixed in advance (supported, limited support, not supported), not tests of statistical significance. “Not supported” means the data do not show that kind of deterioration.</p>
+    <p class="note">Three later checks are marked <span class="supp">Supplementary check</span>. They were specified after the preregistered tests, in a separate plan fixed before they ran. They can change how a result is described, never its outcome.</p>
+  </section>
+
+  <!-- HA · H1 carries the turn ("Look closer"); H2 strong; H3 moderate -->
+  <section class="chapter chapter-primary" id="h1" aria-labelledby="h1-q">
+    <div class="col">
+      <p class="section-key">H1 · Price</p>
+      <h2 id="h1-q">Has flying home become more expensive?</h2>
+      <p class="outcome"><span class="badge">Not supported</span> The typical fare paid fell, island-wide and at all three airports.</p>
+      <div class="headline">
+        <p class="big" data-fact="fare_iw_pct">…</p>
+        <p class="big-label">Typical fare paid island-wide, after inflation: <strong data-fact="fare_iw_start">…</strong> in <span class="nowrap">2010–12</span>, <strong data-fact="fare_iw_end">…</strong> in <span class="nowrap">mid-2022</span> to <span class="nowrap">mid-2025</span>.</p>
+      </div>
+    </div>
+    <div class="col-wide">
+      <figure class="chart" aria-labelledby="p1a-title">
+        <p class="chart-title" id="p1a-title">Lower at every airport</p>
+        <p class="chart-sub">Typical (median) fare paid, 2024 dollars: 2010–12 and <span class="nowrap">mid-2022</span> to <span class="nowrap">mid-2025</span>.</p>
+        <div class="chart-body" id="p1a"></div>
+        <figcaption>Source: US DOT Airline Origin and Destination Survey (DB1B), a 10% sample of tickets; taxes included, bag and seat fees excluded. Changes are computed before rounding. Smaller airports have fewer observations; at Ponce, the evidence is the observed median only. The full quarter-by-quarter record is on the <a href="evidence/#quarterly">Evidence and methods</a> page.</figcaption>
+        <details class="data" id="p1a-data"></details>
+      </figure>
+    </div>
+
+    <div class="closer" aria-labelledby="r1-title">
+      <div class="col">
+        <p class="closer-key">Look closer</p>
+        <p class="objection">Is that just people flying different routes?</p>
+        <p>A typical fare can fall because travellers switch to cheaper routes, without anyone paying less for the same trip. So compare each route with itself: the same mainland airport to the same Puerto Rico airport, in both periods.</p>
+      </div>
+      <div class="col-wide">
+        <figure class="chart" aria-labelledby="r1-title">
+          <p class="supp">Supplementary check</p>
+          <p class="chart-title" id="r1-title">Comparing the same <span data-fact="r1_eligible">…</span> routes over time</p>
+          <p class="chart-sub">Each square is one route flown in both periods, island-wide. Typical fare paid, after inflation: <span class="nowrap">mid-2022</span> to <span class="nowrap">mid-2025</span> compared with 2010–12.</p>
+          <div class="legend" aria-hidden="true"><span><i class="sw sw-recent"></i>Lower recently</span><span><i class="sw sw-hollow"></i>Higher recently</span></div>
+          <div class="chart-body" id="r1"></div>
+          <figcaption>Source: US DOT Airline Origin and Destination Survey (DB1B), 10% ticket sample. A route qualifies if it had enough sampled passengers in both windows. Routes are not named, and no route-level fare or average change is shown. Each square counts one route, whatever its size; the share of passengers is stated separately.</figcaption>
+          <details class="data" id="r1-data"></details>
+        </figure>
+      </div>
+      <div class="col">
+        <p class="reveal">On <span data-fact="r1_lower">…</span> of <span data-fact="r1_eligible">…</span> routes, the fare paid was lower. Those routes carried <span data-fact="r1_cov_start">…</span> of the sampled passengers flying from the mainland to Puerto Rico in <span class="nowrap">2010–12</span>, and <span data-fact="r1_cov_end">…</span> recently.</p>
+        <p class="note">San Juan alone: lower on <span data-fact="r1_sju_lower">…</span> of <span data-fact="r1_sju_eligible">…</span> routes.</p>
+        <p class="estimand"><strong>Preregistered and supplementary.</strong> This route-by-route comparison is a supplementary check. The preregistered tests also followed fixed routes, but year to year across the whole period; island-wide, that check found no clear direction, and its result depended on which routes passed the screening. So the formal island-wide answer to the overall price question (H0) stays at <em>limited support</em>, even though the typical fare fell.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="h2" aria-labelledby="h2-q">
+    <div class="col">
+      <p class="section-key">H2 · Access</p>
+      <h2 id="h2-q">Has flying home become less accessible?</h2>
+      <p class="outcome"><span class="badge">Not supported</span> Every airport gained scheduled seats.</p>
+      <div class="headline">
+        <p class="big" data-fact="seats_iw_signed">…</p>
+        <p class="big-label">Seats airlines scheduled a year, island-wide: about <strong><span data-fact="seats_iw_start_m">…</span> million</strong> in <span class="nowrap">2010–12</span>, <strong><span data-fact="seats_iw_end_m">…</span> million</strong> in <span class="nowrap">2023–25</span>.</p>
+      </div>
+      <p class="objection objection-sm">Didn’t air travel grow everywhere?</p>
+    </div>
+    <div class="col-wide">
+      <figure class="chart" aria-labelledby="b1-title">
+        <p class="supp">Supplementary check</p>
+        <p class="chart-title" id="b1-title">Seats to Puerto Rico grew more than twice as fast as US domestic seats</p>
+        <p class="chart-sub">Change in scheduled seats a year, 2010–12 to 2023–25 (median of each three-year window).</p>
+        <div class="chart-body" id="b1"></div>
+        <figcaption>Source: BTS T-100 Domestic Segment, scheduled passenger service. Puerto Rico: flights from the US mainland. US domestic: flights within the 50 states and DC, with Puerto Rico and the territories excluded. Same years, service definition and measure for both.</figcaption>
+        <details class="data" id="b1-data"></details>
+      </figure>
+    </div>
+    <div class="col">
+      <p>Nonstop service reached a median of <span data-fact="origins_iw_end">…</span> mainland airports a month, up from <span data-fact="origins_iw_start">…</span>, and departures rose <span data-fact="dep_iw_pct">…</span>. Every airport gained seats; the airport-by-airport figures are in <a href="#h4">H4</a>.</p>
+      <p class="note">These are seats airlines scheduled, not seats sold or available on a given date. More seats do not by themselves mean easier travel or lower prices.</p>
+    </div>
+  </section>
+
+  <section class="chapter chapter-moderate" id="h3" aria-labelledby="h3-q">
+    <div class="col">
+      <p class="section-key">H3 · Timing</p>
+      <h2 id="h3-q">Does getting home increasingly depend on when you travel?</h2>
+      <p class="outcome"><span class="badge">Supported</span> Island-wide and at San Juan. Limited support at Aguadilla and Ponce.</p>
+      <div class="headline">
+        <p class="big"><span data-fact="gap_iw_start">…</span><span class="arrow" aria-hidden="true">→</span><span class="sr-only"> to </span><span data-fact="gap_iw_end">…</span></p>
+        <p class="big-label">The gap between the busiest and leanest months of scheduled seats, as a share of an average month, island-wide (<span class="nowrap">2010–12</span> vs <span class="nowrap">2023–25</span>): a <strong data-fact="gap_iw_pct">…</strong> relative increase (computed before rounding).</p>
+        <p class="vs"><span class="supp supp-inline">Supplementary check</span> US domestic flights, same years: <span data-fact="us_gap_start">…</span> to <span data-fact="us_gap_end">…</span>, no widening.</p>
+      </div>
+      <p class="objection objection-sm">So did some months get harder?</p>
+    </div>
+    <div class="col-wide">
+      <figure class="chart" aria-labelledby="m1-title">
+        <p class="supp">Supplementary check</p>
+        <p class="chart-title" id="m1-title">Every month gained seats</p>
+        <p class="chart-sub">Scheduled seats per month, island-wide (median of each three-year window).</p>
+        <div class="legend" aria-hidden="true"><span><i class="sw sw-hist"></i>2010–12</span><span><i class="sw sw-recent"></i>2023–25</span></div>
+        <div class="chart-body" id="m1"></div>
+        <figcaption>Source: BTS T-100 Domestic Segment, mainland US to Puerto Rico. Busy and lean months are the three with the highest and lowest share of the year in 2010–12. Percentages are the change in each month’s seats.</figcaption>
+        <details class="data" id="m1-data"></details>
+      </figure>
+    </div>
+    <div class="col">
+      <p>The lean months lost share of the year, not seats: their typical gain was <span data-fact="lean_med">…</span>, against <span data-fact="peak_med">…</span> for the busy months. The typical fare was lower in every season, including the busiest; what grew was the gap between seasons.</p>
+      <p class="unevenness"><strong>More uneven is not the same as harder.</strong> The measures here describe how seats and fares were spread across the year. A more uneven calendar, alongside more seats in every month and a lower typical fare in every season, is not on these measures evidence that getting home became harder. They do not show whether anyone could find a seat or a fare on the dates they needed.</p>
+      <p class="qual">The widening rests mainly on <span class="nowrap">2024–25</span>: in 2022 and 2023 the seat gap was at or below its early-2010s level. Fares were more uneven between seasons in each of 2022–24, by an uncertain amount.</p>
+      <p class="note">Fares moved the same way: a typical quarter’s fare sat further from its annual level, from <span data-fact="mrsd_iw_start">…</span> to <span data-fact="mrsd_iw_end">…</span> island-wide and from <span data-fact="mrsd_sju_start">…</span> to <span data-fact="mrsd_sju_end">…</span> at San Juan, where the seat gap widened <span data-fact="gap_sju_pct">…</span> (relative). The fare measure is quarterly, so it barely registers a change confined to one quarter.</p>
+    </div>
+  </section>
+
+  <!-- KYŪ · resolution: the airports, the verdict, the limits -->
+  <section class="chapter chapter-compact" id="h4" aria-labelledby="h4-q">
+    <div class="col">
+      <p class="section-key">H4 · Airports</p>
+      <h2 id="h4-q">Do island-wide gains hide losses at individual airports?</h2>
+      <p class="outcome"><span class="badge">Not supported</span> Tested on price and access.</p>
+      <div class="headline">
+        <p class="big">0<span class="big-of"> of </span>3</p>
+        <p class="big-label">airports where the typical fare rose or scheduled seats fell while the island-wide figures improved.</p>
+      </div>
+    </div>
+    <div class="col-wide">
+      <figure class="chart" aria-labelledby="p4-title">
+        <p class="chart-title" id="p4-title">Three airports, three measures, one scale</p>
+        <p class="chart-sub">Individual airports. Percent change, 2010–12 to 2023–25; every column uses the same scale.</p>
+        <div class="chart-body" id="p4"></div>
+        <div class="airport-notes">
+          <div><h3>San Juan</h3><p id="note-SJU"></p></div>
+          <div><h3>Aguadilla</h3><p id="note-BQN"></p></div>
+          <div><h3>Ponce</h3><p id="note-PSE"></p></div>
+        </div>
+        <figcaption>Source: BTS T-100 Domestic Segment; fare statements from the DB1B survey (values at San Juan; direction only at the two smaller airports). Seasonal gap: busiest minus leanest month of seats, each as a share of the year's average month; the column shows the relative change in that gap, not percentage points or seat counts.</figcaption>
+        <details class="data" id="p4-data"></details>
+      </figure>
+    </div>
+    <div class="col">
+      <p>Aguadilla and Ponce are smaller, with fewer observations. Their seasonal measures for seats and fares moved in opposite directions, and the two measures are not comparable in level.</p>
+    </div>
+  </section>
+
+    <section class="col verdict" id="verdict" aria-labelledby="h0-q">
+    <p class="section-key">Bottom line · H0</p>
+    <h2 id="h0-q">Has getting home become materially harder?</h2>
+    <p class="verdict-lede">Three answers, not one score.</p>
+    <p class="verdict-h0">The formal outcomes below refer to H0, the preregistered statement that getting home <em>has not</em> become materially harder. “Supported” means the measured change was small or favoured travellers; it is not a statistical equivalence claim.</p>
+    <ol class="verdict-list">
+      <li>
+        <span class="vkey">Price</span>
+        <span class="vans">Not harder, through <span class="nowrap">mid-2025</span></span>
+        <span class="vsub">The typical fare paid fell everywhere, and on almost every route flown in both periods. <span class="vformal">Formal H0 outcome, price: supported at each airport; limited support island-wide.</span></span>
+      </li>
+      <li>
+        <span class="vkey">Access</span>
+        <span class="vans">Not harder, through 2025</span>
+        <span class="vsub">Airlines scheduled far more seats, faster than US domestic growth. Supply only, not seats sold. <span class="vformal">Formal H0 outcome, access: supported, island-wide and at each airport.</span></span>
+      </li>
+      <li>
+        <span class="vkey">Timing</span>
+        <span class="vans">No clear evidence of greater difficulty</span>
+        <span class="vsub">The busy–lean gap widened between the two periods, mainly in <span class="nowrap">2024–25</span>; every month still had more seats and every season a lower typical fare. <span class="vformal">Formal H0 outcome, timing: not supported, island-wide and at each airport. H3: supported island-wide and at San Juan; limited support at Aguadilla and Ponce.</span></span>
+      </li>
+    </ol>
+    <p class="verdict-close">Through <span class="nowrap">mid-2025</span>, the data do not show getting home becoming harder on price or access. The year became somewhat more uneven, mostly in the last two years, but not in a way these measures can call harder.</p>
+  </section>
+
+  <section class="col cannot" aria-labelledby="cannot-h">
+    <h2 id="cannot-h">What the data cannot tell us</h2>
+    <p class="cannot-lede">Lower typical fares and more scheduled seats do not mean that every traveller found it easier to get home.</p>
+    <dl class="cannot-list">
+      <dt>Affordability</dt><dd>Fares are adjusted for inflation, not compared with income. There are no income data.</dd>
+      <dt>The cost of a whole trip</dt><dd>What any one traveller paid, fares quoted at booking, and bag and seat fees are not measured.</dd>
+      <dt>A seat when you need it</dt><dd>Scheduled seats are not seats for sale on a given date or at a given price. Holiday weeks and single days are not measured.</dd>
+      <dt>Fares after mid-2025</dt><dd>A change in the federal fare survey in July 2025 means later fares are not compared with earlier ones.</dd>
+      <dt>The journey itself</dt><dd>Connections, delays and cancellations are not measured, and no airline is reported separately.</dd>
+      <dt>Why things changed</dt><dd>The analysis describes changes between two periods. It does not establish their causes.</dd>
+    </dl>
+    <p class="method-link"><strong>How this was done:</strong> four questions and their outcome rules were fixed before the two periods were compared (an earlier data-quality review had already been seen); three supplementary checks followed in a separate frozen plan. Sources, definitions, every formal outcome, the full quarterly fare record and how to cite are in <a href="evidence/">Evidence and methods</a>.</p>
+  </section>
+</main>
+
+<footer class="pubfoot">
+  <div class="pf-inner">
+    <p class="pf-title">The Price of Getting Home</p>
+    <p><strong>Fixed analytical record.</strong> Fares: US DOT Origin and Destination Survey (DB1B), 2010 Q1 to 2025 Q2. Scheduled seats: BTS T-100 Domestic Segment, 2010–2025. Inflation: BLS CPI-U. Data retrieved 10–11 December 2026. Not updated after publication.</p>
+    <p>Independent personal research using public government data, developed on personal time as a noncommercial project. Not affiliated with, sponsored by or endorsed by any employer or other organisation. <a href="evidence/#disclosures">Disclosures</a></p>
+    <p class="pf-links">Steven Ponce · <a href="https://orcid.org/0000-0003-4457-1633">ORCID</a> · <a href="https://www.linkedin.com/in/stevenponce/">LinkedIn</a> · <a href="https://github.com/poncest">GitHub</a> · <a href="evidence/#cite">How to cite</a></p>
+    <p class="pf-credits">Built with R and D3; typefaces Lora and Inter (SIL Open Font License); D3 by Mike Bostock (ISC License).</p>
+  </div>
+</footer>
+</body>
+</html>

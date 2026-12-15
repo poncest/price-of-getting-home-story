@@ -1,0 +1,41 @@
+# PGH · public-build allowlist (explicit paths relative to site/; no wildcards)
+# Only files named here can enter dist/public. Adding a file is a deliberate act.
+# Page
+index.html
+# Evidence and methods page (addendum 3)
+evidence/index.html
+css/site.css
+js/main.js
+js/ui.js
+js/format.js
+js/evidence.js
+js/charts/rows.js
+js/charts/fares.js
+js/charts/r1.js
+js/charts/b1.js
+js/charts/m1.js
+js/charts/p4.js
+# Vendored library (D3 v7.9.2, ISC)
+vendor/d3.v7.9.2.min.js
+# Social preview image (Phase 6; rendered from P1a, cleared values only)
+social.png
+# Self-hosted fonts (SIL OFL 1.1)
+fonts/lora-latin-400-normal.woff2
+fonts/lora-latin-400-italic.woff2
+fonts/lora-latin-600-normal.woff2
+fonts/lora-latin-700-normal.woff2
+fonts/inter-latin-400-normal.woff2
+fonts/inter-latin-500-normal.woff2
+fonts/inter-latin-600-normal.woff2
+fonts/inter-latin-700-normal.woff2
+# Data contract (P4-1; Phase 5: synthetic fares replaced by the cleared tier, decision P5-W1-20261213)
+data/summary.json
+data/access_windows.json
+data/seasonal_gap.json
+data/seasonality_cycle.json
+data/fares_cleared.json
+# Phase 5 (PGH_12): public T-100 context for B1, M1 and the H3 US line (R/19_phase5_export_context.R)
+data/seats_context.json
+# Formal outcome labels for the Evidence page (R/20_phase5_export_outcomes.R)
+data/outcomes.json
+data/manifest.json
